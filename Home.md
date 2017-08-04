@@ -1,2 +1,10 @@
 Welcome to the Weather-Project wiki!
 ![int1](https://user-images.githubusercontent.com/30718815/28961332-e5f5d384-793c-11e7-8d07-78b5c637ccfa.png)
+![int2](https://user-images.githubusercontent.com/30718815/28961416-36c007f8-793d-11e7-8005-5725d39e97b1.png)
+![int3](https://user-images.githubusercontent.com/30718815/28961418-36c16ae4-793d-11e7-8c0a-ab4a0b5d0894.png)
+![int4](https://user-images.githubusercontent.com/30718815/28961417-36c04d80-793d-11e7-93c5-54eede3796ef.png)
+![int5lower](https://user-images.githubusercontent.com/30718815/28961419-36c5d9f8-793d-11e7-9c8d-70fa8c7f0ae4.png)
+![int5upper](https://user-images.githubusercontent.com/30718815/28961421-36cf8e58-793d-11e7-9155-d79a7a58609b.png)
+![int6lower](https://user-images.githubusercontent.com/30718815/28961420-36ca1df6-793d-11e7-8085-be4e887e6422.png)
+![int6upper](https://user-images.githubusercontent.com/30718815/28961422-36e37d0a-793d-11e7-96fb-4aa40e666200.png)
+![int7](https://user-images.githubusercontent.com/30718815/28961423-36f0c8de-793d-11e7-8151-9ff81b9244c0.png)
